@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Nejad Ihsan — @justcooking — Systems, Interactive Web and Agentic Tooling">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Nejad Ihsan — @justcooking — CS Student and Software Builder">
   <defs>
     <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(240, 246, 252, 0.045)" stroke-width="1" />
@@ -61,30 +61,30 @@
     <path d="M 1100 194 L 1100 206 M 1094 200 L 1106 200" />
   </g>
 
-  <text x="52" y="48" class="mono meta">// PROFILE.SPEC :: JUSTCOOKING // REV 2026.12</text>
+  <text x="52" y="48" class="mono meta">JUSTCOOKING // GITHUB PROFILE // 2026</text>
 
   <rect x="974" y="29" width="174" height="28" rx="14" class="pill-bg" />
   <circle cx="994" cy="43" r="4" fill="#f59e0b" class="pulse-ring" />
   <circle cx="994" cy="43" r="3.5" fill="#f59e0b" />
-  <text x="1008" y="47" class="mono pill-text">SYSTEMS ONLINE</text>
+  <text x="1008" y="47" class="mono pill-text">CURRENTLY BUILDING</text>
 
   <line x1="52" y1="68" x2="1148" y2="68" stroke="#262e3d" stroke-width="1" />
 
   <text x="52" y="140" class="title">NEJAD IHSAN</text>
   <text x="52" y="176" class="mono handle">@justcooking</text>
   <text x="176" y="176" class="mono sub-mono">  /  nejadihsan.me  /  B.Tech CSE · IIIT Kottayam</text>
-  <text x="52" y="212" class="bio">Building first-principles interactive web labs, agentic developer workflows, and calm everyday software.</text>
+  <text x="52" y="212" class="bio">Building interactive web apps, physics simulators, Android tools, and AI dev workflows.</text>
 
   <line x1="52" y1="242" x2="1148" y2="242" stroke="#262e3d" stroke-width="1" />
 
-  <rect x="52" y="258" width="298" height="30" rx="6" class="pill-bg" />
-  <text x="68" y="277" class="mono pill-text">01 / FULL-STACK &amp; INTERACTIVE WEB</text>
+  <rect x="52" y="258" width="252" height="30" rx="6" class="pill-bg" />
+  <text x="68" y="277" class="mono pill-text">01 / WEB APPS &amp; SIMULATIONS</text>
 
-  <rect x="366" y="258" width="276" height="30" rx="6" class="pill-bg" />
-  <text x="382" y="277" class="mono pill-text">02 / AI AGENTS &amp; MCP TOOLING</text>
+  <rect x="320" y="258" width="236" height="30" rx="6" class="pill-bg" />
+  <text x="336" y="277" class="mono pill-text">02 / MCP &amp; AI DEV TOOLS</text>
 
-  <rect x="658" y="258" width="290" height="30" rx="6" class="pill-bg" />
-  <text x="674" y="277" class="mono pill-text">03 / DIGITAL WELL-BEING &amp; SAFETY</text>
+  <rect x="572" y="258" width="248" height="30" rx="6" class="pill-bg" />
+  <text x="588" y="277" class="mono pill-text">03 / ANDROID &amp; SAFETY APPS</text>
 
-  <text x="1148" y="277" text-anchor="end" class="mono meta">11.6°N 75.6°E // IN</text>
+  <text x="1148" y="277" text-anchor="end" class="mono meta">KERALA, IN</text>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Engineering Pillars Specification Matrix">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Focus Areas: Web and Simulations, AI and Dev Tooling, Android and Everyday Apps">
   <defs>
     <style>
       :root {
@@ -40,41 +40,38 @@
     </style>
   </defs>
 
-  <rect x="0" y="0" width="1200" height="250" class="bg" />
+  <rect x="0" y="0" width="1200" height="240" class="bg" />
 
-  <!-- Card 1 -->
-  <rect x="12" y="12" width="376" height="226" rx="10" class="card" />
-  <text x="34" y="42" class="mono kicker">PILLAR 01 // INTERACTIVE SYSTEMS</text>
-  <text x="34" y="72" class="sans heading">Web Engineering &amp; Visual Labs</text>
-  <text x="34" y="102" class="sans copy">Real-time physics engines, CAD cutaways,</text>
-  <text x="34" y="122" class="sans copy">Web Audio waveguide synthesis, and</text>
+  <rect x="12" y="12" width="376" height="216" rx="10" class="card" />
+  <text x="34" y="42" class="mono kicker">01 // WEB &amp; SIMULATIONS</text>
+  <text x="34" y="72" class="sans heading">Interactive Web &amp; Audio</text>
+  <text x="34" y="102" class="sans copy">Browser physics sims, 2D CAD views,</text>
+  <text x="34" y="122" class="sans copy">Web Audio exhaust synthesis, and</text>
   <text x="34" y="142" class="sans copy">step-by-step algorithm visualizers.</text>
-  <line x1="34" y1="164" x2="366" y2="164" stroke="var(--border)" stroke-width="1" />
-  <text x="34" y="186" class="mono spec">TS · React · Vite · Canvas · Three.js</text>
-  <rect x="34" y="204" width="332" height="6" rx="3" class="track" />
-  <rect x="34" y="204" width="305" height="6" rx="3" class="fill-bar" />
+  <line x1="34" y1="162" x2="366" y2="162" stroke="var(--border)" stroke-width="1" />
+  <text x="34" y="184" class="mono spec">TS · React · Vite · Canvas · Three.js</text>
+  <rect x="34" y="200" width="332" height="5" rx="2.5" class="track" />
+  <rect x="34" y="200" width="305" height="5" rx="2.5" class="fill-bar" />
 
-  <!-- Card 2 -->
-  <rect x="412" y="12" width="376" height="226" rx="10" class="card" />
-  <text x="434" y="42" class="mono kicker">PILLAR 02 // AGENTIC WORKFLOWS</text>
-  <text x="434" y="72" class="sans heading">AI Tooling &amp; MCP Architecture</text>
-  <text x="434" y="102" class="sans copy">Model Context Protocol integrations,</text>
-  <text x="434" y="122" class="sans copy">Antigravity CLI workflows, and rapid</text>
-  <text x="434" y="142" class="sans copy">prototyping backed by manual code audits.</text>
-  <line x1="434" y1="164" x2="766" y2="164" stroke="var(--border)" stroke-width="1" />
-  <text x="434" y="186" class="mono spec">MCP · GitHub API · CLI · Vercel</text>
-  <rect x="434" y="204" width="332" height="6" rx="3" class="track" />
-  <rect x="434" y="204" width="275" height="6" rx="3" class="fill-bar" />
+  <rect x="412" y="12" width="376" height="216" rx="10" class="card" />
+  <text x="434" y="42" class="mono kicker">02 // DEV TOOLING</text>
+  <text x="434" y="72" class="sans heading">AI Agents &amp; MCP Setups</text>
+  <text x="434" y="102" class="sans copy">Wiring up MCP servers, Antigravity CLI</text>
+  <text x="434" y="122" class="sans copy">workflows, and fast prototypes while</text>
+  <text x="434" y="142" class="sans copy">reading and testing every line myself.</text>
+  <line x1="434" y1="162" x2="766" y2="162" stroke="var(--border)" stroke-width="1" />
+  <text x="434" y="184" class="mono spec">MCP · GitHub API · CLI · Vercel</text>
+  <rect x="434" y="200" width="332" height="5" rx="2.5" class="track" />
+  <rect x="434" y="200" width="275" height="5" rx="2.5" class="fill-bar" />
 
-  <!-- Card 3 -->
-  <rect x="812" y="12" width="376" height="226" rx="10" class="card" />
-  <text x="834" y="42" class="mono kicker">PILLAR 03 // HUMAN-CENTRIC UTILITY</text>
-  <text x="834" y="72" class="sans heading">Digital Well-being &amp; Safety</text>
-  <text x="834" y="102" class="sans copy">Calm, distraction-aware mobile and web</text>
-  <text x="834" y="122" class="sans copy">utilities designed for everyday clarity,</text>
-  <text x="834" y="142" class="sans copy">cyber safety, and focused learning.</text>
-  <line x1="834" y1="164" x2="1166" y2="164" stroke="var(--border)" stroke-width="1" />
-  <text x="834" y="186" class="mono spec">Kotlin · Android · Calm UI · Security</text>
-  <rect x="834" y="204" width="332" height="6" rx="3" class="track" />
-  <rect x="834" y="204" width="260" height="6" rx="3" class="fill-bar" />
+  <rect x="812" y="12" width="376" height="216" rx="10" class="card" />
+  <text x="834" y="42" class="mono kicker">03 // EVERYDAY APPS</text>
+  <text x="834" y="72" class="sans heading">Android &amp; Digital Safety</text>
+  <text x="834" y="102" class="sans copy">Small Kotlin and web utilities built</text>
+  <text x="834" y="122" class="sans copy">to cut out feed noise, track daily</text>
+  <text x="834" y="142" class="sans copy">habits, and keep browsing safer.</text>
+  <line x1="834" y1="162" x2="1166" y2="162" stroke="var(--border)" stroke-width="1" />
+  <text x="834" y="184" class="mono spec">Kotlin · Android · Minimal UI · Safety</text>
+  <rect x="834" y="200" width="332" height="5" rx="2.5" class="track" />
+  <rect x="834" y="200" width="260" height="5" rx="2.5" class="fill-bar" />
 </svg>
