@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Nejad Ihsan — @justcooking — Systems, Interactive Web and Agentic Tooling">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(240, 246, 252, 0.045)" stroke-width="1" />
+    </pattern>
+    <linearGradient id="scanGradDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        font-size: 50px;
+        font-weight: 700;
+        letter-spacing: -1.4px;
+        fill: #f0f6fc;
+      }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .meta { font-size: 12px; letter-spacing: 0.08em; fill: #6e7681; }
+      .handle { font-size: 15px; fill: #f59e0b; font-weight: 600; }
+      .sub-mono { font-size: 14px; fill: #9aa4b2; }
+      .bio {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        font-size: 15px;
+        fill: #9aa4b2;
+      }
+      .pill-bg { fill: #12171f; stroke: #262e3d; stroke-width: 1; }
+      .pill-text { font-size: 11px; letter-spacing: 0.06em; fill: #f0f6fc; font-weight: 600; }
+      .scan-bar { animation: scanSweep 9s ease-in-out infinite; }
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseRing 2.6s ease-out infinite;
+      }
+      @keyframes scanSweep {
+        0% { transform: translateX(-180px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
+      @keyframes pulseRing {
+        0% { transform: scale(0.9); opacity: 0.75; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="320" rx="12" fill="#0d1117" />
+  <rect x="0" y="0" width="1200" height="320" rx="12" fill="url(#grid-dark)" />
+  <rect x="0" y="1" width="140" height="318" fill="url(#scanGradDark)" class="scan-bar" />
+
+  <rect x="12" y="12" width="1176" height="296" rx="10" fill="none" stroke="#262e3d" stroke-width="1" />
+  <path d="M 12 36 L 12 12 L 36 12" fill="none" stroke="#f59e0b" stroke-width="1.5" />
+  <path d="M 1164 12 L 1188 12 L 1188 36" fill="none" stroke="#f59e0b" stroke-width="1.5" />
+  <path d="M 12 284 L 12 308 L 36 308" fill="none" stroke="#f59e0b" stroke-width="1.5" />
+  <path d="M 1164 308 L 1188 308 L 1188 284" fill="none" stroke="#f59e0b" stroke-width="1.5" />
+
+  <g stroke="#6e7681" stroke-width="1" opacity="0.55">
+    <path d="M 900 94 L 900 106 M 894 100 L 906 100" />
+    <path d="M 1100 194 L 1100 206 M 1094 200 L 1106 200" />
+  </g>
+
+  <text x="52" y="48" class="mono meta">// PROFILE.SPEC :: JUSTCOOKING // REV 2026.12</text>
+
+  <rect x="974" y="29" width="174" height="28" rx="14" class="pill-bg" />
+  <circle cx="994" cy="43" r="4" fill="#f59e0b" class="pulse-ring" />
+  <circle cx="994" cy="43" r="3.5" fill="#f59e0b" />
+  <text x="1008" y="47" class="mono pill-text">SYSTEMS ONLINE</text>
+
+  <line x1="52" y1="68" x2="1148" y2="68" stroke="#262e3d" stroke-width="1" />
+
+  <text x="52" y="140" class="title">NEJAD IHSAN</text>
+  <text x="52" y="176" class="mono handle">@justcooking</text>
+  <text x="176" y="176" class="mono sub-mono">  /  nejadihsan.me  /  B.Tech CSE · IIIT Kottayam</text>
+  <text x="52" y="212" class="bio">Building first-principles interactive web labs, agentic developer workflows, and calm everyday software.</text>
+
+  <line x1="52" y1="242" x2="1148" y2="242" stroke="#262e3d" stroke-width="1" />
+
+  <rect x="52" y="258" width="298" height="30" rx="6" class="pill-bg" />
+  <text x="68" y="277" class="mono pill-text">01 / FULL-STACK &amp; INTERACTIVE WEB</text>
+
+  <rect x="366" y="258" width="276" height="30" rx="6" class="pill-bg" />
+  <text x="382" y="277" class="mono pill-text">02 / AI AGENTS &amp; MCP TOOLING</text>
+
+  <rect x="658" y="258" width="290" height="30" rx="6" class="pill-bg" />
+  <text x="674" y="277" class="mono pill-text">03 / DIGITAL WELL-BEING &amp; SAFETY</text>
+
+  <text x="1148" y="277" text-anchor="end" class="mono meta">11.6°N 75.6°E // IN</text>
+</svg>

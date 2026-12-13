@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Engineering Pillars Specification Matrix">
+  <defs>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --card: #f6f8fa;
+        --border: #d0d7de;
+        --text-primary: #1f2328;
+        --text-secondary: #57606a;
+        --text-muted: #6e7781;
+        --accent: #d97706;
+        --track: #e6ebf1;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d1117;
+          --card: #12171f;
+          --border: #262e3d;
+          --text-primary: #f0f6fc;
+          --text-secondary: #9aa4b2;
+          --text-muted: #6e7681;
+          --accent: #f59e0b;
+          --track: #1f2633;
+        }
+      }
+      .bg { fill: var(--bg); }
+      .card { fill: var(--card); stroke: var(--border); stroke-width: 1; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .kicker { font-size: 11px; letter-spacing: 0.08em; fill: var(--accent); font-weight: 700; }
+      .heading { font-size: 17px; font-weight: 700; fill: var(--text-primary); }
+      .copy { font-size: 13px; fill: var(--text-secondary); }
+      .spec { font-size: 11.5px; fill: var(--text-muted); }
+      .track { fill: var(--track); }
+      .fill-bar { fill: var(--accent); animation: barPulse 4.5s ease-in-out infinite; }
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="250" class="bg" />
+
+  <!-- Card 1 -->
+  <rect x="12" y="12" width="376" height="226" rx="10" class="card" />
+  <text x="34" y="42" class="mono kicker">PILLAR 01 // INTERACTIVE SYSTEMS</text>
+  <text x="34" y="72" class="sans heading">Web Engineering &amp; Visual Labs</text>
+  <text x="34" y="102" class="sans copy">Real-time physics engines, CAD cutaways,</text>
+  <text x="34" y="122" class="sans copy">Web Audio waveguide synthesis, and</text>
+  <text x="34" y="142" class="sans copy">step-by-step algorithm visualizers.</text>
+  <line x1="34" y1="164" x2="366" y2="164" stroke="var(--border)" stroke-width="1" />
+  <text x="34" y="186" class="mono spec">TS · React · Vite · Canvas · Three.js</text>
+  <rect x="34" y="204" width="332" height="6" rx="3" class="track" />
+  <rect x="34" y="204" width="305" height="6" rx="3" class="fill-bar" />
+
+  <!-- Card 2 -->
+  <rect x="412" y="12" width="376" height="226" rx="10" class="card" />
+  <text x="434" y="42" class="mono kicker">PILLAR 02 // AGENTIC WORKFLOWS</text>
+  <text x="434" y="72" class="sans heading">AI Tooling &amp; MCP Architecture</text>
+  <text x="434" y="102" class="sans copy">Model Context Protocol integrations,</text>
+  <text x="434" y="122" class="sans copy">Antigravity CLI workflows, and rapid</text>
+  <text x="434" y="142" class="sans copy">prototyping backed by manual code audits.</text>
+  <line x1="434" y1="164" x2="766" y2="164" stroke="var(--border)" stroke-width="1" />
+  <text x="434" y="186" class="mono spec">MCP · GitHub API · CLI · Vercel</text>
+  <rect x="434" y="204" width="332" height="6" rx="3" class="track" />
+  <rect x="434" y="204" width="275" height="6" rx="3" class="fill-bar" />
+
+  <!-- Card 3 -->
+  <rect x="812" y="12" width="376" height="226" rx="10" class="card" />
+  <text x="834" y="42" class="mono kicker">PILLAR 03 // HUMAN-CENTRIC UTILITY</text>
+  <text x="834" y="72" class="sans heading">Digital Well-being &amp; Safety</text>
+  <text x="834" y="102" class="sans copy">Calm, distraction-aware mobile and web</text>
+  <text x="834" y="122" class="sans copy">utilities designed for everyday clarity,</text>
+  <text x="834" y="142" class="sans copy">cyber safety, and focused learning.</text>
+  <line x1="834" y1="164" x2="1166" y2="164" stroke="var(--border)" stroke-width="1" />
+  <text x="834" y="186" class="mono spec">Kotlin · Android · Calm UI · Security</text>
+  <rect x="834" y="204" width="332" height="6" rx="3" class="track" />
+  <rect x="834" y="204" width="260" height="6" rx="3" class="fill-bar" />
+</svg>

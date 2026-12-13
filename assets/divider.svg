@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation">
+  <defs>
+    <style>
+      :root {
+        --line: #d0d7de;
+        --accent: #d97706;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --line: #262e3d;
+          --accent: #f59e0b;
+        }
+      }
+      .rule { stroke: var(--line); stroke-width: 1; }
+      .node { fill: var(--accent); }
+      .travel {
+        fill: var(--accent);
+        animation: glide 6s ease-in-out infinite;
+      }
+      @keyframes glide {
+        0% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 0.9; }
+        85% { opacity: 0.9; }
+        100% { transform: translateX(1160px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <line x1="12" y1="12" x2="588" y2="12" class="rule" />
+  <line x1="612" y1="12" x2="1188" y2="12" class="rule" />
+  <polygon points="600,6 606,12 600,18 594,12" class="node" />
+  <rect x="12" y="11" width="28" height="2" rx="1" class="travel" />
+</svg>
