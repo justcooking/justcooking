@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://nejadihsan.me">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img src="./assets/hero.svg" alt="Nejad Ihsan (@justcooking) — CS Student & Software Builder" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+      <img src="./assets/hero.svg?v=2" alt="Nejad Ihsan (@justcooking) — CS Student & Software Builder" width="100%" />
     </picture>
   </a>
 </div>
@@ -20,7 +20,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <img src="./assets/divider.svg?v=2" alt="" width="100%" />
 </div>
 
 ### What I Work On
@@ -29,9 +29,9 @@ I'm a Computer Science undergrad at IIIT Kottayam. Most of my time goes into bui
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
-    <img src="./assets/telemetry.svg" alt="Focus areas: Web & Simulations, AI & Dev Tooling, Android & Everyday Apps" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=2" />
+    <img src="./assets/telemetry.svg?v=2" alt="Focus areas: Web & Simulations, AI & Dev Tooling, Android & Everyday Apps" width="100%" />
   </picture>
 </div>
 
@@ -134,7 +134,7 @@ I'm a Computer Science undergrad at IIIT Kottayam. Most of my time goes into bui
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <img src="./assets/divider.svg?v=2" alt="" width="100%" />
 </div>
 
 <div align="center">
